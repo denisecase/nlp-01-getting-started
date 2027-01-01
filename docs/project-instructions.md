@@ -1,5 +1,8 @@
 # Project Instructions
 
+Use with the [EPIC Workflows](https://professional-analytics.github.io/epic/).
+If your machine is not ready, complete [Setup](https://professional-analytics.github.io/setup/) first.
+
 ## Goal
 
 Get familiar with Web Mining and Applied NLP Python projects and
@@ -7,24 +10,9 @@ the key areas where we implement and present our work.
 
 The goal is to get a professional Python project running successfully.
 
-## Common Workflows
+## Explore the Example Project
 
-We hope things go well, but sometimes they don't.
-To avoid repeating common workflows and troubleshooting help
-in every example project, we've consolidated
-common steps into one central guide.
-
-The guide provides the detailed instructions needed
-to complete these professional workflows.
-
-## A. Set Up Machine
-
-Complete [Workflow A: Set Up Machine](https://denisecase.github.io/pro-analytics-02/workflow-a-set-up-machine/)
-if your machine is not ready.
-
-## B. Explore Example Project
-
-Follow [Workflow B: Explore Example Project](https://denisecase.github.io/pro-analytics-02/workflow-b-explore-example-project/).
+Follow [E. Explore](https://professional-analytics.github.io/epic/explore/).
 
 Explore how the example:
 
@@ -36,20 +24,15 @@ Explore how the example:
 
 Review the example code and results.
 
-## C. Start New Project
+## Make Your Own Copy
 
-Follow [Workflow C: Start New Project](https://denisecase.github.io/pro-analytics-02/workflow-c-start-new-project/).
+Follow [P. Perform](https://professional-analytics.github.io/epic/perform/) through
+[Make It Yours](https://professional-analytics.github.io/epic/perform/make-it-yours/).
 
 IMPORTANT: New repository name:
 **nlp-01-getting-started-custom**.
 
 VERIFY: You have completed git add-commit-push to GitHub at least twice.
-
-## D. Apply Skills
-
-Follow [Workflow D: Apply Skills](https://denisecase.github.io/pro-analytics-02/workflow-d-apply-skills/).
-
-### Progression 1. Your Project Works Like the Example
 
 Ensure your new custom project runs like the example.
 
@@ -65,9 +48,9 @@ This project illustrates **where** (in what folders and files)
 those common required updates occur (and how to find them).
 We'll make similar changes in every custom project.
 
-## E. Finalize Project
+## Communicate Results Professionally
 
-Follow [Workflow E: Finalize Project](https://denisecase.github.io/pro-analytics-02/workflow-e-finalize/).
+Follow [C. Communicate](https://professional-analytics.github.io/epic/communicate/).
 
 Since no analytical changes are required,
 `docs/index.md` needs only minor updates.
@@ -86,7 +69,7 @@ Update project-specific links to ensure they point to
 - [ ] The `src/nlp` package path is unchanged.
 - [ ] The example script runs successfully and produces its results.
 - [ ] All necessary commands are provided and work successfully.
-- [ ] Links to the Professional Python Guide (pro-analytics-02) remain unchanged.
+- [ ] Links to the EPIC Workflows remain unchanged.
 - [ ] Commit history shows **at least** the git add-commit-push history required in the instructions.
 
 ---
