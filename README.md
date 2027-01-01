@@ -8,7 +8,6 @@
 [![uv managed](https://img.shields.io/badge/uv-managed-DE5FE9)](https://docs.astral.sh/uv/)
 [![ty type checked](https://img.shields.io/badge/ty-type_checked-2F80ED)](https://docs.astral.sh/ty/)
 [![Zensical docs](https://img.shields.io/badge/Zensical-docs-purple)](https://zensical.org/)
-[![MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
 
 > Retrieve, process, and visualize text from the web using Python.
 
@@ -170,5 +169,4 @@ testing, documentation, and code quality.
 
 - [Hosted Documentation](https://denisecase.github.io/nlp-01-getting-started/)
 - [EPIC Workflows](https://professional-analytics.github.io/epic/)
-- [Citation](CITATION.cff)
 - [License](LICENSE)
